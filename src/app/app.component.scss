@@ -1,0 +1,18 @@
+.card {
+    width: calc(100% - 2rem);
+    margin: 1rem;
+    img {
+        border-radius: 50%;
+    }
+    &.table-card {
+        padding: 0.5rem;
+        background: #091a32;
+        border: 1px solid #0b213f;
+        border-radius: 6px;
+    }
+}
+
+
+// :host ::ng-deep .p-menubar-start { // in styles.scss w/o ng-deep ... 
+//     display: flex;
+// }

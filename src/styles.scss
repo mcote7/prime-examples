@@ -1,1 +1,35 @@
-/* You can add global styles to this file, and also import other style files */
+// @import "primeicons/primeicons.css";
+
+
+body {
+    margin: 0;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-color: var(--surface-ground);
+    font-family: var(--font-family);
+    font-weight: 400;
+    color: var(--text-color);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.main-nav {
+    .p-menubar-start {
+        display: flex;
+    }
+}
+
+.table-card {
+    .p-datatable>.p-datatable-wrapper {
+        border-radius: 6px;
+    }
+    .p-datatable .p-datatable-tbody > tr > td {
+        background: var(--surface-ground);
+        white-space: nowrap;
+        &.comment-text-wrap {
+            white-space: normal;
+            max-width: 10rem; // not sure why ... 
+        }
+    }
+}
