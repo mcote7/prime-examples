@@ -16,7 +16,7 @@ export const TABLE_DATA = [
         "favorite": false
     },
     {
-        "name": "mimimi",
+        "name": "Mark Cote",
         "email": "mimilcote7@gmail.com",
         "phone": "8898989890",
         "comment": "",

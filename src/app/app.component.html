@@ -2,7 +2,7 @@
 <div class="card main-nav">
     <p-menubar [model]="navMenuItems">
         <ng-template pTemplate="start">
-            <img src="https://media.licdn.com/dms/image/D5635AQEvVlo0SXda2w/profile-framedphoto-shrink_100_100/0/1672786401747?e=1685318400&v=beta&t=qYf8eRxk2Iu4uWZYgh-VTozJ-prVToXXgKd4Hr75ZJ8"
+            <img src="https://media.licdn.com/dms/image/D5635AQEvVlo0SXda2w/profile-framedphoto-shrink_200_200/0/1672786401747?e=1687892400&v=beta&t=60tQRmb8EvRsQZrl5aTfCPUrs2D91SO-wZXPB3QSPv0"
                 height="40" class="mr-2" />
         </ng-template>
         <ng-template pTemplate="end">
@@ -12,6 +12,7 @@
 </div>
 <!--  -->
 <p-divider></p-divider>
+<!--  -->
 <!--  -->
 <div class="card table-card">
     <p-table [value]="(tableData$|async)!">
@@ -38,7 +39,17 @@
     </p-table>
 </div>
 <!--  -->
-<ng-container *ngIf="isInactive$|async">
-    <p>you have been logged out due to inactivity...</p>
-    <button (click)="login()">login</button>
-</ng-container>
+<!-- <p-dialog 
+    [visible]="isInactive$|async"
+    [modal]="true"
+    [draggable]="false"
+    [resizable]="false"
+    header="Logged out">
+    <p class="m-0">
+        you have been logged out due to inactivity...
+    </p>
+    <ng-template pTemplate="footer">
+        <p-button (click)="login()" label="Login" styleClass="p-button-sm"></p-button>
+    </ng-template>
+</p-dialog> -->
+<!--  -->

@@ -9,12 +9,17 @@ import { MenubarModule } from 'primeng/menubar';
 import { InputTextModule } from 'primeng/inputtext';
 import { DividerModule } from 'primeng/divider';
 import { TableModule } from 'primeng/table';
+import { DialogModule } from 'primeng/dialog';
+import { ButtonModule } from 'primeng/button';
+
 
 const PrimeImports: Array<any> = [
     MenubarModule,
     InputTextModule,
     DividerModule,
     TableModule,
+    DialogModule,
+    ButtonModule,
 ];
 
 @NgModule({
