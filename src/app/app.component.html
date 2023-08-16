@@ -2,7 +2,7 @@
 <div class="card main-nav">
     <p-menubar [model]="navMenuItems">
         <ng-template pTemplate="start">
-            <img src="https://media.licdn.com/dms/image/D5635AQEvVlo0SXda2w/profile-framedphoto-shrink_200_200/0/1672786401747?e=1687892400&v=beta&t=60tQRmb8EvRsQZrl5aTfCPUrs2D91SO-wZXPB3QSPv0"
+            <img src="https://img.memegenerator.net/images/10371568.jpg"
                 height="40" class="mr-2" />
         </ng-template>
         <ng-template pTemplate="end">
@@ -14,7 +14,7 @@
 <p-divider></p-divider>
 <!--  -->
 <!--  -->
-<div class="card table-card">
+<div class="card table-card" (mousemove)="move()">
     <p-table [value]="(tableData$|async)!">
         <ng-template pTemplate="header">
             <tr>
@@ -39,11 +39,13 @@
     </p-table>
 </div>
 <!--  -->
+<view-one/>
+<!--  -->
 <!-- <p-dialog 
     [visible]="isInactive$|async"
     [modal]="true"
-    [draggable]="false"
-    [resizable]="false"
+    [draggable]="true"
+    [resizable]="true"
     header="Logged out">
     <p class="m-0">
         you have been logged out due to inactivity...

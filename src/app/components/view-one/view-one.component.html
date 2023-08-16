@@ -1,0 +1,9 @@
+<div 
+(mousemove)="move()"
+>
+    <p>view-one works!</p>
+    <ng-container *ngIf="returnTrue(myString)">
+        <p style="color: red;">true</p>
+    </ng-container>
+    {{ toLow(myString) }} {{ myString.toLowerCase() }}
+</div>

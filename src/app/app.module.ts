@@ -11,6 +11,8 @@ import { DividerModule } from 'primeng/divider';
 import { TableModule } from 'primeng/table';
 import { DialogModule } from 'primeng/dialog';
 import { ButtonModule } from 'primeng/button';
+import { ViewOneComponent } from './components/view-one/view-one.component';
+import { ViewTwoComponent } from './components/view-two/view-two.component';
 
 
 const PrimeImports: Array<any> = [
@@ -24,7 +26,9 @@ const PrimeImports: Array<any> = [
 
 @NgModule({
     declarations: [
-        AppComponent
+        AppComponent,
+        ViewOneComponent,
+        ViewTwoComponent
     ],
     imports: [
         BrowserModule,

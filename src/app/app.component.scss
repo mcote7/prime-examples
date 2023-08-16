@@ -1,9 +1,14 @@
 .card {
     width: calc(100% - 2rem);
     margin: 1rem;
+
     img {
         border-radius: 50%;
+        object-fit: cover;
+        height: 40px;
+        width: 40px;
     }
+
     &.table-card {
         padding: 0.5rem;
         background: #091a32;
