@@ -1,8 +1,8 @@
 export const TABLE_DATA = [
     {
         "name": "Michael Cote",
-        "email": "michaelcote7@gmail.com",
-        "phone": "2063756709",
+        "email": "michaelcote2347@gmail.com",
+        "phone": "1232342345",
         "comment": "",
         "id": 1,
         "favorite": true
