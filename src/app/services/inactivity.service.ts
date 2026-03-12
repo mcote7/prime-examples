@@ -55,6 +55,7 @@ export class InactivityService {
                         // TODO: show toast ? ... 
                     }
                     if(secondsLeft === 0) {
+                        // test w/o ng NgZone.run
                         this.ngZone.run(() => {
                             this.isInactive.next(true); // => && || kick to login page ... 
                             this.titleService.setTitle('🟠 INACTIVE');
